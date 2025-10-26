@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tiny Bakery 🍰 | Ngọt ngào mỗi ngày</title>
+        <link rel="icon" type="image/png" href="logo.png">
+        <link rel="stylesheet" href="style.css">
+    </head>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo"><img src="logo.png"> Tiny Bakery</div>
+        <nav class="nav">
+            <a href="index.html" class="active">Trang chủ</a>
+            <a href="sanpham.html">Sản phẩm</a>
+            <a href="cart.html">Giỏ hàng (<span id="cartCount">0</span>)</a>
+            <a href="order-history.html">Lịch sử</a>
+            <a href="lienhe.html">Liên hệ</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <!-- 🎬 Video nền thay cho ảnh -->
+        <video autoplay muted loop playsinline class="hero-video">
+    <source src="https://www.pexels.com/vi-vn/download/video/7550997/" type="video/mp4">
+    Trình duyệt của bạn không hỗ trợ video.
+  </video>
+
+        <div class="overlay">
+            <img src="ICON.png" alt="Tiny Bakery Logo" class="overlay-logo">
+            <h1> Ngọt ngào – Tinh tế – Tươi mới mỗi ngày</h1>
+            <a href="sanpham.html" class="btn">Khám phá ngay</a>
+        </div>
+
+    </section>
+
+
+    <section class="mini-gallery">
+        <div class="mini-card">
+            <img src="https://bepmina.vn/wp-content/uploads/2021/08/cach-lam-banh-cheesecake-viet-quat.jpeg">
+            <a href="bosuutapvietquat.html">Bộ sưu tập viêt quất 🫐 </a>
+
+        </div>
+        <div class="mini-card">
+            <img src="https://cdn.tgdd.vn/2020/07/CookProduct/32-1200x676.jpg">
+            <a href="bosuutapdautuoi.html">Bộ sưu tập Dâu Tươi 🍓 </a>
+        </div>
+        <div class="mini-card">
+            <img src="https://cdn.tgdd.vn/Files/2020/05/23/1257853/cach-lam-banh-chiffon-socola-bong-mem-chuan-vi-d-12-760x367.jpg">
+            <a href="bosuutapsocola.html">Bộ sưu tập Socola  🍫 </a>
+        </div>
+    </section>
+
+    <main class="content">
+        <div class="left">
+            <section class="section">
+                <h2>Sản phẩm nổi bật</h2>
+                <div class="grid">
+                    <div class="card">
+                        <img src="https://bakewithzoha.com/wp-content/uploads/2025/06/tiramisu-featured.jpg">
+                        <div style="padding:12px">
+                            <h3>Tiramisu Ý</h3>
+                            <p>Hương cà phê & kem mascarpone</p>
+                            <div class="price">55.000₫</div>
+                            <button class="btn" onclick="add('Tiramisu Ý',55000)">+ Thêm</button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://cdn.tgdd.vn/2021/09/CookRecipe/GalleryStep/thanh-pham-1645.jpg">
+                        <div style="padding:12px">
+                            <h3>Mousse Trà Xanh</h3>
+                            <p>Béo nhẹ, thơm matcha Nhật Bản</p>
+                            <div class="price">50.000₫</div>
+                            <button class="btn" onclick="add('Mousse Trà Xanh',50000)">+ Thêm</button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://product.hstatic.net/200000811733/product/kd_06234_b8c9fd2ece0b4c9f86111964e6f9e24f.jpg">
+                        <div style="padding:12px">
+                            <h3>Donut Socola</h3>
+                            <p>Phủ socola ngọt ngào</p>
+                            <div class="price">30.000₫</div>
+                            <button class="btn" onclick="add('Donut Socola',30000)">+ Thêm</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <aside class="right">
+            <div class="sidebar-box">
+                <h3>📰 Tin mới</h3>
+                <ul>
+                    <li><a href="uudai.html">🎄 Mùa lễ hội ngọt ngào đã đến! Khám phá Bộ sưu tập Giáng Sinh mới nhất  </a></li>
+                    <li><a href="sanpham.html" class="btn">🌸 Tháng 11 ngọt ngào – Khám phá những hương vị bánh mới cực hấp dẫn!</a></li>
+                    <li><a href="bosuutapvietquat.html">✨ Đắm chìm trong hương vị Việt Quất – tươi mát, quyến rũ và đầy sức sống!</a></li>
+                    <li><a href="baquan.html">Cách bảo quản bánh kem</a></li>
+                </ul>
+
+            </div>
+
+            <div class="sidebar-box">
+                <h3>💡 Ưu đãi đặc biệt</h3>
+                <p>Giảm 15% cho đơn hàng đầu tiên khi đặt online 💕</p>
+            </div>
+
+            <div class="sidebar-box">
+                <h3>📞 Liên hệ nhanh</h3>
+                <p><a href="https://maps.app.goo.gl/oAnXyD14ZVGkSu1y6">📍123 Đ. Tân Kỳ Tân Quý, Tân Sơn Nhì, Tân Phú, Thành phố Hồ Chí Minh </a> <br>☎ 0869 490 341<br>✉ tinybakery@gmail.com</p>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div>
+            <h3>Về Tiny Bakery</h3>
+            <p>Tiệm bánh ngọt hiện đại – nơi gửi gắm vị ngọt và niềm vui qua từng chiếc bánh 💗.</p>
+        </div>
+        <div>
+            <h3>Liên hệ</h3>
+            <p>📞 0869 490 341<br>✉ tinybakery@gmail.com</p>
+        </div>
+        <div>
+            <h3>Theo dõi</h3>
+            <p><a href="https://www.facebook.com/">Facebook</a><br><a href="https://www.instagram.com/">Instagram</a><br><a href="https://www.tiktok.com/vi-VN/">TikTok</a></p>
+        </div>
+        <div class="footer-bottom">© 2025 Tiny Bakery | Designed by nhóm sinh viên Trường Đại học Tài nguyên &amp; Môi trường TP.HCM.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

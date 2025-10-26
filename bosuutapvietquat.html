@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bộ sưu tập Việt Quất – Tiny Bakery</title>
+      <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo"><img src="logo.png"> Tiny Bakery</div>
+        <nav class="nav">
+            <a href="index.html">Trang chủ</a>
+            <a href="sanpham.html">Sản phẩm</a>
+            <a href="cart.html">Giỏ hàng (<span id="cartCount">0</span>)</a>
+            <a href="order-history.html">Lịch sử</a>
+            <a href="lienhe.html">Liên hệ</a>
+        </nav>
+    </header>
+
+    <section class="blueberry-hero">
+        <h1>Bộ sưu tập Việt Quất 🫐</h1>
+        <p>Hương vị tươi mát, màu sắc tím dịu và sự sáng tạo tinh tế – khám phá những món bánh lấy cảm hứng từ trái việt quất thanh tao.</p>
+    </section>
+
+    <!-- Sản phẩm 1 -->
+    <div class="product-full">
+        <img src="https://bepmina.vn/wp-content/uploads/2021/08/cach-lam-banh-cheesecake-viet-quat.jpeg" alt="Cheesecake Việt Quất">
+        <div class="product-text">
+            <h2>Cheesecake Việt Quất</h2>
+            <p>Lớp phô mai mịn màng hòa quyện cùng mứt việt quất tươi, vị chua nhẹ cân bằng độ ngọt vừa phải. Đế bánh giòn tan và hương thơm tự nhiên khiến bạn không thể quên.</p>
+            <div class="price">60.000₫</div>
+            <button class="btn add-to-cart" data-name="Cheesecake Việt Quất" data-price="60000">+ Thêm vào giỏ</button>
+        </div>
+    </div>
+
+    <!-- Sản phẩm 2 -->
+    <div class="product-full">
+        <img src="https://product.hstatic.net/200000432033/product/img_7205_3875f77d9adf4a188c2e54debd47e52e_grande.jpg">
+        <div class="product-text">
+            <h2>Mousse Việt Quất</h2>
+            <p>Một tác phẩm ngọt ngào kết hợp giữa vị thanh mát của việt quất và độ béo nhẹ của kem tươi. Màu tím pastel dịu mắt cùng hương vị nhẹ nhàng khiến mỗi miếng bánh là một trải nghiệm thư thái.</p>
+            <div class="price">50.000₫</div>
+            <button class="btn add-to-cart" data-name="Mousse Việt Quất" data-price="50000">+ Thêm vào giỏ</button>
+        </div>
+    </div>
+
+    <!-- Sản phẩm 3 -->
+    <div class="product-full">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb14np0SLoNqg67sMp82Qd3Ekce-uWrJaTGA&s">
+        <div class="product-text">
+            <h2>Cupcake Việt Quất</h2>
+            <p>Những chiếc cupcake nhỏ xinh với phần cốt bánh mềm, bên trong là nhân mứt việt quất ngọt dịu. Lớp kem phô mai phủ trên cùng tạo nên vị béo mịn khó cưỡng.</p>
+            <div class="price">40.000₫</div>
+            <button class="btn add-to-cart" data-name="Cupcake Việt Quất" data-price="40000">+ Thêm vào giỏ</button>
+        </div>
+    </div>
+    <footer class="footer">
+        <div>
+            <h3>Về Tiny Bakery</h3>
+            <p>Tiệm bánh ngọt hiện đại – nơi gửi gắm vị ngọt và niềm vui qua từng chiếc bánh 💗.</p>
+        </div>
+        <div>
+            <h3>Liên hệ</h3>
+            <p>📞 0869 490 341<br>✉ tinybakery@gmail.com</p>
+        </div>
+        <div>
+            <h3>Theo dõi</h3>
+            <p><a href="https://www.facebook.com/">Facebook</a><br><a href="https://www.instagram.com/">Instagram</a><br><a href="https://www.tiktok.com/vi-VN/">TikTok</a></p>
+        </div>
+        <div class="footer-bottom">© 2025 Tiny Bakery | Designed by nhóm sinh viên Trường Đại học Tài nguyên &amp; Môi trường TP.HCM.</div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Kích hoạt sự kiện cho các nút thêm giỏ
+        document.addEventListener("DOMContentLoaded", () => {
+            updateCount();
+            document.querySelectorAll(".add-to-cart").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const name = btn.dataset.name;
+                    const price = parseInt(btn.dataset.price);
+                    add(name, price);
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>

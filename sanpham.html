@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Tất cả sản phẩm – Tiny Bakery</title>
+    <link rel="stylesheet" href="style.css">
+      <link rel="icon" type="image/png" href="logo.png">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo"><img src="logo.png"> Tiny Bakery</div>
+        <nav class="nav">
+            <a href="index.html">Trang chủ</a>
+            <a href="sanpham.html" class="active">Sản phẩm</a>
+            <a href="cart.html">Giỏ hàng (<span id="cartCount">0</span>)</a>
+            <a href="order-history.html">Lịch sử</a>
+            <a href="lienhe.html">Liên hệ</a>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h2>Tất cả sản phẩm</h2>
+        <div class="grid">
+
+            <!-- HÀNG 1 -->
+            <div class="card">
+                <img src="https://stylesweet.com/wp-content/uploads/2023/01/Pastelmacarons_featured.jpg">
+                <div style="padding:12px">
+                    <h3>Macaron Pastel</h3>
+                    <p>Vỏ giòn, nhân mềm vị vani</p>
+                    <div class="price">25.000₫</div>
+                    <button class="btn" onclick="add('Macaron Pastel',25000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.tgdd.vn/2020/11/CookRecipe/GalleryStep/thanh-pham-677.jpg">
+                <div style="padding:12px">
+                    <h3>Bông lan kem dâu</h3>
+                    <p>Bánh xốp, kem dâu tươi</p>
+                    <div class="price">45.000₫</div>
+                    <button class="btn" onclick="add('Bông lan kem dâu',45000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://bakewithzoha.com/wp-content/uploads/2025/06/tiramisu-featured.jpg">
+                <div style="padding:12px">
+                    <h3>Tiramisu Ý</h3>
+                    <p>Hương cà phê & kem mascarpone</p>
+                    <div class="price">55.000₫</div>
+                    <button class="btn" onclick="add('Tiramisu Ý',55000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <!-- HÀNG 2 -->
+            <div class="card">
+                <img src="https://cdn.tgdd.vn/2021/09/CookRecipe/GalleryStep/thanh-pham-1645.jpg">
+                <div style="padding:12px">
+                    <h3>Mousse Trà Xanh</h3>
+                    <p>Béo nhẹ, thơm matcha Nhật Bản</p>
+                    <div class="price">50.000₫</div>
+                    <button class="btn" onclick="add('Mousse Trà Xanh',50000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://product.hstatic.net/200000811733/product/kd_06234_b8c9fd2ece0b4c9f86111964e6f9e24f.jpg">
+                <div style="padding:12px">
+                    <h3>Donut Socola</h3>
+                    <p>Phủ socola ngọt ngào</p>
+                    <div class="price">30.000₫</div>
+                    <button class="btn" onclick="add('Donut Socola',30000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://delishglobe.com/wp-content/uploads/2024/11/Croissants-article.png">
+                <div style="padding:12px">
+                    <h3>Croissant Bơ</h3>
+                    <p>Bánh sừng bò giòn xốp, thơm bơ</p>
+                    <div class="price">28.000₫</div>
+                    <button class="btn" onclick="add('Croissant Bơ',28000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <!-- HÀNG 3 -->
+            <div class="card">
+                <img src="https://bepmina.vn/wp-content/uploads/2021/08/cach-lam-banh-cheesecake-viet-quat.jpeg">
+                <div style="padding:12px">
+                    <h3>Cheesecake Việt Quất</h3>
+                    <p>Phô mai béo mịn, topping việt quất</p>
+                    <div class="price">60.000₫</div>
+                    <button class="btn" onclick="add('Cheesecake Việt Quất',60000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkt_EWXFXveId786uh3M0BOiEm6ynenjXdZQ&s">
+                <div style="padding:12px">
+                    <h3>Cookie Bơ</h3>
+                    <p>Giòn tan, thơm bơ sữa</p>
+                    <div class="price">20.000₫</div>
+                    <button class="btn" onclick="add('Cookie Bơ',20000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp-cngWbeTwTdx5jCNAbDfk53X3dmke_YWrw&s">
+                <div style="padding:12px">
+                    <h3>Red Velvet Cupcake</h3>
+                    <p>Đỏ quyến rũ, kem phô mai mịn</p>
+                    <div class="price">40.000₫</div>
+                    <button class="btn" onclick="add('Red Velvet Cupcake',40000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <!-- HÀNG 4 -->
+            <div class="card">
+                <img src="https://gisele.vn/wp-content/uploads/2024/05/Red-Velvet-Cookie-With-Cream-Cheese-Banh-quy-red-velvet-nhan-pho-mai-kem-14-of-16.jpg">
+                <div style="padding:12px">
+                    <h3>Bánh quy dâu bơ</h3>
+                    <p>Giòn tan, thơm bơ ngậy và vị dâu nhẹ nhàng</p>
+                    <div class="price">25.000₫</div>
+                    <button class="btn" onclick="add('Bánh quy dâu bơ',25000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://bizweb.dktcdn.net/thumb/1024x1024/100/429/555/products/z4269486537007-b18b133036dea6b41ab30d510167ec12.jpg?v=1683208642907">
+                <div style="padding:12px">
+                    <h3>Mousse Dâu</h3>
+                    <p>Lớp mousse mềm mịn cùng topping dâu tươi</p>
+                    <div class="price">50.000₫</div>
+                    <button class="btn" onclick="add('Mousse Dâu',50000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://www.huongnghiepaau.com/wp-content/uploads/2019/01/mon-banh-gion-thom.jpg">
+                <div style="padding:12px">
+                    <h3>Bánh Mì Bơ Tỏi</h3>
+                    <p>Giòn rụm, thơm lừng bơ tỏi</p>
+                    <div class="price">22.000₫</div>
+                    <button class="btn" onclick="add('Bánh Mì Bơ Tỏi',22000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <!-- HÀNG 5 – VIỆT QUẤT & NOEL -->
+            <div class="card">
+                <img src="https://product.hstatic.net/200000432033/product/img_7205_3875f77d9adf4a188c2e54debd47e52e_grande.jpg">
+                <div style="padding:12px">
+                    <h3>Mousse Việt Quất</h3>
+                    <p>Một tác phẩm ngọt ngào kết hợp giữa vị thanh mát của việt quất</p>
+                    <div class="price">50.000₫</div>
+                    <button class="btn" onclick="add('Mousse Việt Quất',50000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb14np0SLoNqg67sMp82Qd3Ekce-uWrJaTGA&s">
+                <div style="padding:12px">
+                    <h3>Cupcake Việt Quất</h3>
+                    <p>Những chiếc cupcake nhỏ xinh với phần cốt bánh mềm</p>
+                    <div class="price">40.000₫</div>
+                    <button class="btn" onclick="add('Cupcake Việt Quất',40000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://storage.googleapis.com/onelife-public/blog.onelife.vn/2023/10/f53a516f-2.png">
+                <div style="padding:12px">
+                    <h3>Mousse Socola</h3>
+                    <p>Lớp mousse tan chảy cùng vị đắng nhẹ của cacao nguyên chất</p>
+                    <div class="price">50.000₫</div>
+                    <button class="btn" onclick="add('Mousse Socola',50000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <!-- HÀNG 6 – GIÁNG SINH -->
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0AgNBcwqpPuiOqR3G11TwF7PwnQrqs43c0Q&s">
+                <div style="padding:12px">
+                    <h3>Bánh khúc cây Noel</h3>
+                    <p>Biểu tượng của mùa lễ hội, ngọt ngào và tinh tế 🎅</p>
+                    <div class="price">120.000₫</div>
+                    <button class="btn" onclick="add('Bánh khúc cây Noel',120000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://file.hstatic.net/200000438087/file/npx03ukktvymhtcrh3tq_34408efa9b88473c9fcf7f916b4a367a_grande.jpg">
+                <div style="padding:12px">
+                    <h3>Bánh quy Giáng Sinh</h3>
+                    <p>Giòn tan, thơm bơ, phủ đường tuyết – món quà nhỏ xinh cho mùa yêu thương ❄️</p>
+                    <div class="price">60.000₫</div>
+                    <button class="btn" onclick="add('Bánh quy Giáng Sinh',60000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://monchericakes.com/wp-content/uploads/2024/04/IMG_3908.jpg">
+                <div style="padding:12px">
+                    <h3>Cupcake Tuyết Trắng</h3>
+                    <p>Béo nhẹ vị vani, phủ kem bông tuyết – tươi mới và dịu dàng 🎀</p>
+                    <div class="price">45.000₫</div>
+                    <button class="btn" onclick="add('Cupcake Tuyết Trắng',45000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://product.hstatic.net/200000015764/product/img_6012_cbbf503cf6d046e2aed1e27f152f8263_large.jpg">
+                <div style="padding:12px">
+                    <h3>Mousse Socola Noel</h3>
+                    <p>Vị socola đậm đà kết hợp lớp kem béo mịn – món quà ngọt ngào cho đêm đông ✨</p>
+                    <div class="price">75.000₫</div>
+                    <button class="btn" onclick="add('Mousse Socola Noel',75000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.tgdd.vn/2020/11/CookRecipe/GalleryStep/thanh-pham-870.jpg">
+                <div style="padding:12px">
+                    <h3>Mini Cupcake Ông Già Noel</h3>
+                    <p>Trang trí đáng yêu, lớp kem đỏ trắng nổi bật không khí Giáng Sinh 🎅</p>
+                    <div class="price">55.000₫</div>
+                    <button class="btn" onclick="add('Mini Cupcake Ông Già Noel',55000)">+ Thêm</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnSb9JVly77KHEhK0CPD8YLaZaVI-sn9ksKA&s">
+                <div style="padding:12px">
+                    <h3>Macaron Giáng Sinh</h3>
+                    <p>Vỏ giòn, nhân dẻo mềm, nhiều vị ngọt dịu – tinh tế và sang trọng 💕</p>
+                    <div class="price">65.000₫</div>
+                    <button class="btn" onclick="add('Macaron Giáng Sinh',65000)">+ Thêm</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div>
+            <h3>Về Tiny Bakery</h3>
+            <p>Tiệm bánh ngọt hiện đại – nơi gửi gắm vị ngọt và niềm vui qua từng chiếc bánh 💗.</p>
+        </div>
+        <div>
+            <h3>Liên hệ</h3>
+            <p>📞 0869 490 341<br>✉ tinybakery@gmail.com</p>
+        </div>
+        <div>
+            <h3>Theo dõi</h3>
+            <p><a href="https://www.facebook.com/">Facebook</a><br><a href="https://www.instagram.com/">Instagram</a><br><a href="https://www.tiktok.com/vi-VN/">TikTok</a></p>
+        </div>
+        <div class="footer-bottom">© 2025 Tiny Bakery | Designed by nhóm sinh viên Trường Đại học Tài nguyên &amp; Môi trường TP.HCM.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
